@@ -1,0 +1,1 @@
+This page list the database details of all the apps on-boarded.
